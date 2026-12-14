@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Наращивание ресниц — Санкт-Петербург и Мурино</title>
+  <meta name="description" content="Наращивание ресниц в Санкт-Петербурге и Мурино. Классика, 2D, 3D, объём. Запись через Dikidi, Telegram, Instagram.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; color: #333; line-height: 1.6; background: #fff; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+    header { background: #fdf6f9; padding: 60px 0; text-align: center; }
+    header h1 { font-size: 2.2rem; color: #b04a7a; margin-bottom: 15px; }
+    header p { font-size: 1.1rem; color: #666; }
+    .btn { display: inline-block; background: #b04a7a; color: #fff; padding: 12px 28px; border-radius: 30px; text-decoration: none; font-weight: 600; margin-top: 20px; transition: 0.3s; }
+    .btn:hover { background: #933a63; }
+    section { padding: 50px 0; }
+    h2 { text-align: center; font-size: 1.8rem; color: #b04a7a; margin-bottom: 30px; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .service { background: #fdf6f9; padding: 25px; border-radius: 15px; text-align: center; }
+    .service h3 { color: #b04a7a; margin-bottom: 10px; }
+    .service .price { font-size: 1.3rem; font-weight: 700; color: #333; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+    .gallery img { width: 100%; border-radius: 12px; aspect-ratio: 1/1; object-fit: cover; }
+    .about { background: #fdf6f9; padding: 50px 20px; border-radius: 20px; text-align: center; }
+    .reviews { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .review { background: #fdf6f9; padding: 20px; border-radius: 15px; font-style: italic; }
+    .contacts { text-align: center; }
+    .contacts a { display: inline-block; margin: 10px; color: #b04a7a; font-weight: 600; text-decoration: none; }
+    footer { background: #333; color: #fff; text-align: center; padding: 20px; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>Наращивание ресниц</h1>
+    <p>Санкт-Петербург и Мурино · Студия <strong>[ИМЯ МАСТЕРА]</strong></p>
+    <a class="btn" href="https://dikidi.ru/" target="_blank">Записаться онлайн</a>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <h2>Услуги и цены</h2>
+    <div class="services">
+      <div class="service"><h3>Классика</h3><div class="price">[ЦЕНА] ₽</div><p>1D, естественный эффект</p></div>
+      <div class="service"><h3>2D</h3><div class="price">[ЦЕНА] ₽</div><p>Лёгкий объём</p></div>
+      <div class="service"><h3>3D</h3><div class="price">[ЦЕНА] ₽</div><p>Выразительный взгляд</p></div>
+      <div class="service"><h3>Объём</h3><div class="price">[ЦЕНА] ₽</div><p>4D–5D, максимальная густота</p></div>
+      <div class="service"><h3>Ламинирование</h3><div class="price">[ЦЕНА] ₽</div><p>Свои ресницы с изгибом</p></div>
+      <div class="service"><h3>Коррекция</h3><div class="price">[ЦЕНА] ₽</div><p>Обновление наращивания</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Портфолио</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/400?text=Фото+1" alt="Работа 1">
+      <img src="https://via.placeholder.com/400?text=Фото+2" alt="Работа 2">
+      <img src="https://via.placeholder.com/400?text=Фото+3" alt="Работа 3">
+      <img src="https://via.placeholder.com/400?text=Фото+4" alt="Работа 4">
+      <img src="https://via.placeholder.com/400?text=Фото+5" alt="Работа 5">
+      <img src="https://via.placeholder.com/400?text=Фото+6" alt="Работа 6">
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container about">
+    <h2>О мастере</h2>
+    <p>Меня зовут <strong>[ИМЯ]</strong>. Я мастер по наращиванию ресниц в Санкт-Петербурге и Мурино. Работаю с классикой, объёмом и ламинированием. Использую только качественные материалы, стерильные инструменты и создаю комфортную атмосферу.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Отзывы</h2>
+    <div class="reviews">
+      <div class="review">«Очень аккуратно, ресницы держатся долго. Приду ещё!» — Анна</div>
+      <div class="review">«Уютная студия, приятная атмосфера. Рекомендую!» — Мария</div>
+      <div class="review">«Лучший мастер в Мурино, результат превзошёл ожидания» — Екатерина</div>
+    </div>
+  </div>
+</section>
+
+<section class="contacts">
+  <div class="container">
+    <h2>Запись и контакты</h2>
+    <p>Записаться можно удобным способом:</p>
+    <a href="https://dikidi.ru/" target="_blank">Dikidi (онлайн-запись)</a>
+    <a href="https://t.me/ВАШ_ТЕЛЕГРАМ" target="_blank">Telegram</a>
+    <a href="https://instagram.com/ВАШ_ИНСТАГРАМ" target="_blank">Instagram</a>
+    <p style="margin-top:20px;">Санкт-Петербург и Мурино · [РЕЖИМ РАБОТЫ]</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© [ГОД] Студия наращивания ресниц · Санкт-Петербург и Мурино</p>
+  </div>
+</footer>
+
+</body>
+</html>
